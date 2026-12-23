@@ -1,0 +1,50 @@
+AddonId: PlayniteWrapped_0b7ea4b2-c613-48ea-bb16-097ab51a69ba
+Type: Generic
+Name: Playnite Wrapped
+Author: Tisma
+ShortDescription: Your gaming recap for the week, month or year, told as a full-screen animated story.
+InstallerManifestUrl: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/manifests/installer.yaml
+SourceUrl: https://github.com/MatisAgr/Playnite-Wrapped
+Links:
+  Tisma Website: https://tisma.dev
+  Tisma GitHub: https://github.com/MatisAgr/
+Description: |
+  A "Wrapped"-style recap of your play time across every platform in your Playnite library,
+  for a week, a month or a year: total time, top games, longest sessions, streaks, studios,
+  achievements, a backlog pick, a podium to guess and a quiz.
+  Requires GameActivity. PlayniteAchievements or SuccessStory adds the achievement slides.
+Tags: ["wrapped", "statistics", "playtime", "recap", "gameactivity", "achievements"]
+IconUrl: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/icon.png
+Screenshots:
+  - Thumbnail: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/intro.jpg
+    Image: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/intro.jpg
+  - Thumbnail: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/4-choix-periode.jpg
+    Image: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/4-choix-periode.jpg
+  - Thumbnail: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/2-temps-de-jeu.jpg
+    Image: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/2-temps-de-jeu.jpg
+  - Thumbnail: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/6-top5.jpg
+    Image: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/6-top5.jpg
+  - Thumbnail: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/top-game.jpg
+    Image: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/top-game.jpg
+  - Thumbnail: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/when-you-play.jpg
+    Image: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/when-you-play.jpg
+  - Thumbnail: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/timeline.jpg
+    Image: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/timeline.jpg
+  - Thumbnail: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/gantt.jpg
+    Image: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/gantt.jpg
+  - Thumbnail: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/genres-profile.jpg
+    Image: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/genres-profile.jpg
+  - Thumbnail: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/marathon.jpg
+    Image: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/marathon.jpg
+  - Thumbnail: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/achievements.jpg
+    Image: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/achievements.jpg
+  - Thumbnail: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/trophies.jpg
+    Image: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/trophies.jpg
+  - Thumbnail: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/quiz.jpg
+    Image: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/quiz.jpg
+  - Thumbnail: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/summary.jpg
+    Image: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/summary.jpg
+  - Thumbnail: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/game-page-stardust.jpg
+    Image: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/game-page-stardust.jpg
+  - Thumbnail: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/game-card-landscape.jpg
+    Image: https://raw.githubusercontent.com/MatisAgr/Playnite-Wrapped/main/docs/screenshots/game-card-landscape.jpg
